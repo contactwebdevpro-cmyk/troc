@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pioche — Petites annonces entre particuliers</title>
+  <meta name="description" content="Achetez et vendez en main propre, près de chez vous. Sans frais cachés, sans livraison imposée." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">⛏️</span> Pioche</a>
+      <form class="search-bar" id="search-form" role="search">
+        <input type="search" id="search-input" placeholder="Rechercher un article, une catégorie..." aria-label="Rechercher" />
+        <button type="submit" class="btn btn-secondary">Chercher</button>
+      </form>
+      <div class="header__actions" id="header-actions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>La bonne affaire <em>se discute en face à face</em>.</h1>
+      <p>Pioche connecte les voisins qui vendent et ceux qui cherchent. Paiement en main propre, échange direct, zéro intermédiaire.</p>
+    </section>
+
+    <nav class="categories" id="categories" aria-label="Catégories">
+      <!-- Remplies dynamiquement -->
+    </nav>
+
+    <section class="listings-section">
+      <h2 class="section-title">Annonces récentes</h2>
+      <div class="listings-grid" id="listings-grid">
+        <!-- Remplies dynamiquement -->
+      </div>
+      <div class="empty-state hidden" id="empty-state">
+        <div class="empty-state__icon">🔍</div>
+        <p>Aucune annonce ne correspond pour le moment.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Pioche — Petites annonces locales. Les transactions se font directement entre membres, en main propre.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

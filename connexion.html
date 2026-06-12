@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Se connecter — Pioche</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">⛏️</span> Pioche</a>
+      <div></div>
+      <div class="header__actions" id="header-actions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-page">
+      <h1>Bon retour parmi nous</h1>
+      <p class="form-page__subtitle">Connectez-vous pour gérer vos annonces et messages.</p>
+
+      <div class="form-error" id="form-error"></div>
+      <div class="form-success" id="form-success"></div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="password">Mot de passe</label>
+          <input type="password" id="password" name="password" required autocomplete="current-password" minlength="6" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Se connecter</button>
+      </form>
+
+      <p class="form-link">
+        Pas encore de compte ? <a href="inscription.html">Créer un compte</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/connexion.js"></script>
+</body>
+</html>

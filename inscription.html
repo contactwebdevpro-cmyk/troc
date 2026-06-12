@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Créer un compte — Pioche</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">⛏️</span> Pioche</a>
+      <div></div>
+      <div class="header__actions" id="header-actions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-page">
+      <h1>Rejoindre Pioche</h1>
+      <p class="form-page__subtitle">Créez votre compte pour déposer des annonces et échanger avec d'autres membres.</p>
+
+      <div class="form-error" id="form-error"></div>
+      <div class="form-success" id="form-success"></div>
+
+      <form id="signup-form">
+        <div class="field">
+          <label for="pseudo">Pseudo</label>
+          <input type="text" id="pseudo" name="pseudo" required minlength="3" maxlength="30" autocomplete="nickname" />
+        </div>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="ville">Ville</label>
+          <input type="text" id="ville" name="ville" required autocomplete="address-level2" />
+        </div>
+        <div class="field">
+          <label for="password">Mot de passe</label>
+          <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password" />
+          <small style="color: var(--color-ink-soft); font-size: 0.8rem;">8 caractères minimum.</small>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Créer mon compte</button>
+      </form>
+
+      <p class="form-link">
+        Déjà inscrit ? <a href="connexion.html">Se connecter</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/inscription.js"></script>
+</body>
+</html>
